@@ -22,6 +22,26 @@ If `/verify-setup` reports everything green, you are set up correctly. If you al
 `~/.claude/skills` directory, move it aside first (`mv ~/.claude/skills ~/.claude/skills.bak`)
 — the symlink needs that path free.
 
+## Skills by lecture
+
+Call any skill by typing `/name` in Claude Code. Skills marked *auto* also load on their own when
+the agent sees a matching task; the others run only when you type them.
+
+| Lecture | Skill | What it is for | How to call it |
+|---|---|---|---|
+| 5 | `writing-for-agents` | The craft of any document an agent reads: `AGENTS.md`/`CLAUDE.md`, skills, pointers, pruning | `/writing-for-agents` (auto) |
+| 5 | `writing-great-skills` | Writing or editing a skill in this repo: frontmatter, the description as trigger, invocation | `/writing-great-skills` (auto) |
+| 5 | `writing-git-commits` | Short commit messages and one logical change per commit | `/writing-git-commits` (auto) |
+| 5 | `domain-modeling` | Build the project's glossary (`GLOSSARY.md`) and record decisions as ADRs | `/domain-modeling` (auto) |
+| 6 | `grill-me` | Shortcut: start a grilling session on your plan or design | `/grill-me` |
+| 6 | `grilling` | A relentless interview, in rounds, until the plan has no open branch | `/grilling` (auto) |
+| 6 | `grill-with-docs` | Grilling that also writes the glossary and ADRs as decisions settle | `/grill-with-docs` (auto) |
+| 6 | `to-spec` | Turn the conversation so far into a written spec, with no further interview | `/to-spec` |
+| 6 | `probe` | Check a load-bearing premise with a cheap test before you build on it | `/probe` (auto) |
+
+Some skills here come from Matt Pocock's `mattpocock/skills` under the MIT license; see
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
 ## Pulling updates
 
 ```bash
@@ -51,4 +71,6 @@ whether a skill applies, so write it as *when to use this*, not *what this is*.
 | Path | What it is |
 |---|---|
 | `verify-setup/` | Checks your environment is wired correctly — run this first |
+| `<skill>/` | One folder per skill in the lecture table above, each with its `SKILL.md` |
+| `THIRD_PARTY_NOTICES.md` | License notice for the skills copied from Matt Pocock's repo |
 | `README.md`, `SETUP.md` | Not skills; docs live at the root alongside skill folders |
