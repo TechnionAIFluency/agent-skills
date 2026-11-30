@@ -33,6 +33,7 @@ the agent sees a matching task; the others run only when you type them.
 | 5 | `writing-great-skills` | Writing or editing a skill in this repo: frontmatter, the description as trigger, invocation | `/writing-great-skills` (auto) |
 | 5 | `writing-git-commits` | Short commit messages and one logical change per commit | `/writing-git-commits` (auto) |
 | 5 | `domain-modeling` | Build the project's glossary (`GLOSSARY.md`) and record decisions as ADRs | `/domain-modeling` (auto) |
+| 5 | `show-me` | Make the agent show you something as one readable HTML page | `/show-me` |
 | 6 | `grill-me` | Shortcut: start a grilling session on your plan or design | `/grill-me` |
 | 6 | `grilling` | A relentless interview, in rounds, until the plan has no open branch | `/grilling` (auto) |
 | 6 | `grill-with-docs` | Grilling that also writes the glossary and ADRs as decisions settle | `/grill-with-docs` (auto) |
