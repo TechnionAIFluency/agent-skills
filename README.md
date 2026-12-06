@@ -39,6 +39,9 @@ the agent sees a matching task; the others run only when you type them.
 | 6 | `grill-with-docs` | Grilling that also writes the glossary and ADRs as decisions settle | `/grill-with-docs` (auto) |
 | 6 | `to-spec` | Turn the conversation so far into a written spec, with no further interview | `/to-spec` |
 | 6 | `probe` | Check a load-bearing premise with a cheap test before you build on it | `/probe` (auto) |
+| 6 | `ask-me` | Find decisions the agent left buried in prose and ask you each one as a menu | `/ask-me` (auto) |
+| 6 | `framing-decisions` | Build one good question: the expert answer first, then a menu that can hold it | `/framing-decisions` (auto) |
+| 6 | `handoff` | Write a handoff note into `docs/handoffs/` so a fresh session can continue the work | `/handoff` (auto) |
 
 Some skills here come from Matt Pocock's `mattpocock/skills` under the MIT license; see
 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
