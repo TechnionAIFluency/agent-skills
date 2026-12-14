@@ -1,6 +1,6 @@
 ---
 name: ask-me
-description: Use when the student says "ask me", "what's still open", or wants questions as choices to click rather than prose, and before ending any message that leaves a decision, an assumption, or an open choice buried in text
+description: Use when the student says "ask me", "use AskUserQuestion", "what's still open", or wants questions as choices to click rather than prose, and before ending any message that leaves a decision, an assumption, or an open choice buried in text
 ---
 
 # ask-me
@@ -16,7 +16,8 @@ question you ask; how to write a single question is not repeated here.
 ## 1. Harvest
 
 Sweep everything since the student's last decision: your messages, and the files you wrote in
-them (plans, notes, commit messages, PR text). Look for four kinds, from easy to hard to see:
+them (plans, specs, handoff notes, commit messages, PR text). Look for four kinds, from easy to
+hard to see:
 
 - **Asked in prose.** A question mark inside a paragraph: "Should I…", "do you want…", "one
   open question is…".
@@ -38,7 +39,7 @@ Drop a candidate if any of these is true. Asking it wastes the student's attenti
 - **It changes nothing.** Both answers lead to the same next action. State the assumption in
   one line and move on.
 - **You can settle it yourself.** Reading a file, the code, or running a quick command answers
-  it. Do that, and ask only what is left.
+  it. Do that (see [`probe`](../probe/SKILL.md)), and ask only what is left.
 - **They already answered it.** Search back first. A second ask reads as not listening.
 
 ## 3. Order
@@ -58,6 +59,10 @@ each answer before you write the next question.
 When the questions are done, spend two lines on what you found that the student had not seen
 (the silently settled choices), then act on the answers. Do not repeat their answers back to
 them.
+
+An answer that overrode your recommendation shows a default you held without knowing it. Name
+each such override in one line, so the student can add it to their `CLAUDE.md` if it should
+hold next time.
 
 **Done when** nothing is left that would change your next step without a guess, and every
 assumption still in play has been said out loud.
