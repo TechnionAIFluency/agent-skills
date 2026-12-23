@@ -42,6 +42,8 @@ the agent sees a matching task; the others run only when you type them.
 | 6 | `ask-me` | Find decisions the agent left buried in prose and ask you each one as a menu | `/ask-me` (auto) |
 | 6 | `framing-decisions` | Build one good question: the expert answer first, then a menu that can hold it | `/framing-decisions` (auto) |
 | 6 | `handoff` | Write a handoff note into `docs/handoffs/` so a fresh session can continue the work | `/handoff` (auto) |
+| 6 | `spar` | Ask Codex, a second model, to attack your code, plan, or decision; keeps a per-project record (needs the Codex CLI; sends your question and the files Codex reads to OpenAI) | `/spar` (auto) |
+| 6 | `meta-analysis` | Post-mortem of a long agent session or project: what changed its course and why, with a trajectory chart | `/meta-analysis` |
 
 Some skills here come from Matt Pocock's `mattpocock/skills` under the MIT license; see
 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
@@ -76,5 +78,6 @@ whether a skill applies, so write it as *when to use this*, not *what this is*.
 |---|---|
 | `verify-setup/` | Checks your environment is wired correctly — run this first |
 | `<skill>/` | One folder per skill in the lecture table above, each with its `SKILL.md` |
+| `<skill>/bin/`, `<skill>/test/` | Scripts a skill runs, and their tests (`bash <skill>/test/ci.sh`) — `spar`, `meta-analysis` |
 | `THIRD_PARTY_NOTICES.md` | License notice for the skills copied from Matt Pocock's repo |
 | `README.md`, `SETUP.md` | Not skills; docs live at the root alongside skill folders |
